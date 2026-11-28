@@ -1,0 +1,109 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.github.stacklok": {
+        "https://api.craigmbrown.com/v2/?src=stacklok_toolhive_catalog": {
+          "custom_metadata": {
+            "author": "craigmbrown",
+            "homepage": "https://github.com/craigmbrown/blindoracle-mcp",
+            "license": "Apache-2.0"
+          },
+          "overview": "## BlindOracle (Remote)\n\nBlindOracle is a hosted MCP server for verifiable agent commerce: ERC-8004 agent passports, x402 payments settled in USDC on Base, delegation-proof chains, and MASSAT security audits. No account or API key is needed to connect or browse; `list_services` is free and returns the catalog with live prices. Paid tools return an x402 payment-required result, and the calling agent pays from its own wallet in USDC on Base; the server never moves the caller's funds.",
+          "status": "Active",
+          "tags": [
+            "remote",
+            "x402",
+            "erc-8004",
+            "usdc",
+            "base",
+            "security-audit",
+            "ai-agents"
+          ],
+          "tier": "Official",
+          "tools": [
+            "health_check",
+            "list_services",
+            "agent.prehire-check",
+            "agent.trust-badge",
+            "arbitration.dispute-settlement",
+            "attestation.single-use-seal",
+            "bundle.delegation-chain",
+            "bundle.dispute-evidence",
+            "bundle.due-diligence",
+            "bundle.enterprise-ladder",
+            "bundle.massat-ladder",
+            "bundle.prehire-ladder",
+            "bundle.reputation-badge",
+            "bundle.researched-debate",
+            "bundle.seal-and-badge",
+            "bundle.smb-agent-guardrails",
+            "bundle.trust-paperwork",
+            "bundle.vendor-vetting",
+            "content.youtube-research",
+            "crypto.market-analyzer",
+            "data.business-registry",
+            "data.sec-edgar-filing",
+            "data.web-extract",
+            "delegation.accept",
+            "delegation.record",
+            "deliberation.multi-agent-debate",
+            "finops.token-spend-audit",
+            "ops.agent-workforce-diagnostic",
+            "ops.agent-workforce-report",
+            "ops.due-diligence-scan",
+            "ops.link-integrity",
+            "oracle.alert-generator",
+            "oracle.comprehensive-report",
+            "oracle.cross-chain-prices",
+            "oracle.historical-analysis",
+            "oracle.market-arbitrage",
+            "oracle.price-feed",
+            "oracle.sentiment-analysis",
+            "oracle.volatility-monitor",
+            "procurement.council",
+            "procurement.trust-layer",
+            "procurement.vendor-vetting",
+            "reputation.lookup",
+            "research.ai-answer-audit",
+            "research.topic-deep-researcher",
+            "research.topic-news-scanner",
+            "research.topic-sentiment-analyzer",
+            "security.audit-attestation",
+            "security.concordium-card-verify",
+            "security.enterprise-audit",
+            "security.injection-resilience",
+            "security.massat-audit",
+            "security.massat-conformance",
+            "security.process-attestation",
+            "translation.zh-en",
+            "trust.receipt-verify"
+          ]
+        }
+      }
+    }
+  },
+  "description": "Verifiable agent commerce: ERC-8004 passports, x402 USDC payments on Base, MASSAT security audits",
+  "icons": [
+    {
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "src": "https://raw.githubusercontent.com/stacklok/toolhive-registry/main/registries/toolhive/servers/blindoracle-remote/icon.svg"
+    }
+  ],
+  "name": "io.github.stacklok/blindoracle-remote",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.craigmbrown.com/v2/?src=stacklok_toolhive_catalog"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/craigmbrown/blindoracle-mcp"
+  },
+  "title": "BlindOracle (Remote)",
+  "version": "1.0.0"
+}
